@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\cpp_programs\\class\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E2C3E557-F163-47C0-A1EA-267FC33044B5}|class\\class.vcxproj|E:\\cpp_programs\\class\\class\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{E2C3E557-F163-47C0-A1EA-267FC33044B5}|class\\class.vcxproj|solutionrelative:class\\Main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Main.cpp",
+              "DocumentMoniker": "E:\\cpp_programs\\class\\class\\Main.cpp",
+              "RelativeDocumentMoniker": "class\\Main.cpp",
+              "ToolTip": "E:\\cpp_programs\\class\\class\\Main.cpp",
+              "RelativeToolTip": "class\\Main.cpp",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-04T09:26:47.965Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
